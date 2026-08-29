@@ -1,0 +1,226 @@
+[
+  {
+    "id": "canary-media",
+    "name": "Canary Media",
+    "type": "trade_press",
+    "url": "https://www.canarymedia.com",
+    "articles": [
+      {
+        "id": "canary-01",
+        "title": "Virtual power plants are quietly becoming utilities' favorite grid tool",
+        "published_date": "2026-08-25",
+        "snippet": "A growing number of utilities are launching VPP programs that aggregate residential batteries and smart EV chargers to shave peak demand. Enrollment incentives of $50-$100/kW-year are becoming standard, and utilities say response times from aggregated home batteries now rival gas peaker plants for short-duration events."
+      },
+      {
+        "id": "canary-02",
+        "title": "Rooftop solar attach rates for home batteries hit a new high in Q2",
+        "published_date": "2026-08-21",
+        "snippet": "Nationally, 38% of new residential solar installs now include a battery, up from 22% two years ago, driven by rising utility rates, more frequent outages, and falling battery hardware costs. Installers report backup power resilience, not bill savings, as the primary customer motivator."
+      },
+      {
+        "id": "canary-03",
+        "title": "Offshore wind developer secures financing for Northeast project",
+        "published_date": "2026-08-14",
+        "snippet": "A 1.2 GW offshore wind project off the coast of Massachusetts closed a $2.8 billion financing round, clearing the way for construction to begin next year. The project will supply power to roughly 750,000 homes once operational in 2029."
+      }
+    ]
+  },
+  {
+    "id": "latitude-media",
+    "name": "Latitude Media",
+    "type": "trade_press",
+    "url": "https://www.latitudemedia.com",
+    "articles": [
+      {
+        "id": "latitude-01",
+        "title": "Home electrification installers face a growing electrician shortage",
+        "published_date": "2026-08-26",
+        "snippet": "As demand for panel upgrades, EV charger installs, and battery retrofits rises, licensed electrician capacity has not kept pace. Several electrification-focused installers are piloting apprenticeship partnerships and pre-fab panel kits to cut install time and reduce reliance on scarce skilled labor."
+      },
+      {
+        "id": "latitude-02",
+        "title": "LFP battery costs projected to fall another 12% by 2027",
+        "published_date": "2026-08-19",
+        "snippet": "Lithium iron phosphate cell prices continue their multi-year decline as manufacturing scales in North America. Analysts expect the cost drop to narrow the price gap between budget and premium home battery systems, intensifying competition among residential storage vendors."
+      },
+      {
+        "id": "latitude-03",
+        "title": "Data center power demand strains regional transmission planning",
+        "published_date": "2026-08-10",
+        "snippet": "Surging data center electricity demand is forcing grid operators to rethink multi-year transmission buildout plans, with some regions warning of delayed interconnection queues for new generation projects."
+      }
+    ]
+  },
+  {
+    "id": "electrek",
+    "name": "Electrek",
+    "type": "trade_press",
+    "url": "https://electrek.co",
+    "articles": [
+      {
+        "id": "electrek-01",
+        "title": "NACS becomes the default home charger connector as automakers finalize switch",
+        "published_date": "2026-08-24",
+        "snippet": "With nearly all major automakers now shipping NACS-equipped EVs, home charger manufacturers are discontinuing CCS1-only models. Installers report most 2026 service calls now involve NACS hardware or adapter compatibility questions."
+      },
+      {
+        "id": "electrek-02",
+        "title": "Bidirectional home chargers move toward mainstream pricing",
+        "published_date": "2026-08-17",
+        "snippet": "Vehicle-to-home (V2H) capable chargers dropped below $2,000 for the first time this year, before installation. Combined with newly compatible EV models, industry watchers expect V2H to become a meaningful competitor to stationary home batteries for backup power use cases."
+      },
+      {
+        "id": "electrek-03",
+        "title": "New EV model targets budget buyers with 250-mile range",
+        "published_date": "2026-08-06",
+        "snippet": "A major automaker unveiled a sub-$30,000 EV aimed at first-time buyers, expanding the addressable market for home charging equipment as EV adoption spreads beyond early adopters into mainstream, price-sensitive households."
+      }
+    ]
+  },
+  {
+    "id": "cpuc",
+    "name": "California Public Utilities Commission",
+    "type": "regulatory",
+    "url": "https://www.cpuc.ca.gov",
+    "articles": [
+      {
+        "id": "cpuc-01",
+        "title": "CPUC proposes streamlined interconnection rules for residential battery and EV charger permits",
+        "published_date": "2026-08-27",
+        "snippet": "A new proposed decision would require California utilities to approve straightforward residential battery and Level 2 charger interconnection applications within 5 business days, down from the current average of 15-20 days, citing installer and consumer complaints about permitting delays."
+      },
+      {
+        "id": "cpuc-02",
+        "title": "Commission opens rulemaking on updated NEM export compensation for storage-paired solar",
+        "published_date": "2026-08-12",
+        "snippet": "The rulemaking will examine whether current net metering export rates adequately value the grid services provided by solar-plus-storage systems that can shift exports to peak demand hours, a key economic driver for residential battery adoption."
+      }
+    ]
+  },
+  {
+    "id": "doe",
+    "name": "U.S. Department of Energy",
+    "type": "regulatory",
+    "url": "https://www.energy.gov",
+    "articles": [
+      {
+        "id": "doe-01",
+        "title": "DOE clarifies residential clean energy tax credit eligibility for battery-only retrofits",
+        "published_date": "2026-08-20",
+        "snippet": "Updated guidance confirms that standalone home battery installations, not paired with new solar, remain eligible for the 30% residential clean energy credit, resolving ambiguity that had caused some installers to pause battery-only sales offers."
+      },
+      {
+        "id": "doe-02",
+        "title": "DOE announces $150M in grants for grid resilience microgrid pilots",
+        "published_date": "2026-08-05",
+        "snippet": "Funding will support community and campus-scale microgrid pilots in wildfire- and hurricane-prone regions; residential aggregation programs are eligible as a pilot category but represent a small share of the announced funding."
+      }
+    ]
+  },
+  {
+    "id": "nrel",
+    "name": "National Renewable Energy Laboratory",
+    "type": "research",
+    "url": "https://www.nrel.gov",
+    "articles": [
+      {
+        "id": "nrel-01",
+        "title": "NREL study: aggregated home batteries could defer $2B in distribution upgrades by 2030",
+        "published_date": "2026-08-22",
+        "snippet": "Modeling across three regional utility territories found that coordinated residential battery dispatch during peak periods could materially delay costly local grid upgrades, strengthening the economic case for utility-backed residential storage incentive programs."
+      },
+      {
+        "id": "nrel-02",
+        "title": "Lab benchmarks thermal performance of next-gen solid-state EV battery cells",
+        "published_date": "2026-08-08",
+        "snippet": "Early lab results show promising thermal stability for solid-state cell chemistries under fast-charge conditions, though researchers caution commercial-scale manufacturing remains several years away."
+      }
+    ]
+  },
+  {
+    "id": "rmi",
+    "name": "RMI (Rocky Mountain Institute)",
+    "type": "research",
+    "url": "https://rmi.org",
+    "articles": [
+      {
+        "id": "rmi-01",
+        "title": "RMI report: 'electrification-ready' home retrofits cut total install costs by 30%",
+        "published_date": "2026-08-23",
+        "snippet": "Bundling panel upgrades, wiring, and permitting work across EV charger, battery, and heat pump installs in a single project reduces redundant labor and site visits, according to a new analysis of installer cost data across five states."
+      },
+      {
+        "id": "rmi-02",
+        "title": "Report finds patchwork of state building codes slows electrification retrofits",
+        "published_date": "2026-08-03",
+        "snippet": "Inconsistent state and municipal code requirements for panel capacity, EV-ready wiring, and battery placement are cited as a top barrier for electrification contractors operating across multiple states."
+      }
+    ]
+  },
+  {
+    "id": "pge",
+    "name": "Pacific Gas & Electric",
+    "type": "utility_program",
+    "url": "https://www.pge.com",
+    "articles": [
+      {
+        "id": "pge-01",
+        "title": "PG&E expands battery-backed emergency power program ahead of wildfire season",
+        "published_date": "2026-08-26",
+        "snippet": "The utility is raising rebate caps for customers in high fire-threat districts who install qualifying home battery systems, aiming to reduce reliance on gas generators during Public Safety Power Shutoff events."
+      },
+      {
+        "id": "pge-02",
+        "title": "New time-of-use rate structure widens peak-to-off-peak price gap",
+        "published_date": "2026-08-11",
+        "snippet": "PG&E's revised residential rate plan increases the price differential between peak and off-peak hours by roughly 15%, strengthening the bill-savings case for customers who can shift EV charging and battery discharge to off-peak windows."
+      }
+    ]
+  },
+  {
+    "id": "utility-dive",
+    "name": "Utility Dive",
+    "type": "trade_press",
+    "url": "https://www.utilitydive.com",
+    "articles": [
+      {
+        "id": "utilitydive-01",
+        "title": "Utilities increasingly bundle EV charger and battery incentives into single 'electrification' rebate",
+        "published_date": "2026-08-18",
+        "snippet": "At least a dozen utilities have consolidated separate solar, storage, and EV charger rebate programs into unified electrification incentive packages this year, simplifying the customer journey and application process installers must navigate."
+      },
+      {
+        "id": "utilitydive-02",
+        "title": "Survey: two-thirds of utilities plan to expand demand response programs by 2028",
+        "published_date": "2026-08-02",
+        "snippet": "Rising peak demand and slower-than-hoped transmission buildout are pushing utilities toward demand-side tools, including residential battery and smart charging programs, as a faster alternative to new generation capacity."
+      }
+    ]
+  },
+  {
+    "id": "techcrunch-climate",
+    "name": "TechCrunch Climate",
+    "type": "market_competitive",
+    "url": "https://techcrunch.com/category/climate",
+    "articles": [
+      {
+        "id": "tcclimate-01",
+        "title": "Home energy management startup raises $40M Series B to expand battery + EV charger platform",
+        "published_date": "2026-08-25",
+        "snippet": "The startup's software coordinates solar, battery, and EV charging hardware from multiple manufacturers into a single homeowner app, and plans to use the funding to expand installer partnerships and enter five new states."
+      },
+      {
+        "id": "tcclimate-02",
+        "title": "Established smart panel maker cuts prices 20% amid rising competition",
+        "published_date": "2026-08-13",
+        "snippet": "The price cut follows the entry of several new smart electrical panel competitors targeting the residential electrification retrofit market, intensifying competition among vendors selling panel upgrade hardware to installers and homeowners."
+      },
+      {
+        "id": "tcclimate-03",
+        "title": "Ride-hailing company expands EV fleet leasing program for drivers",
+        "published_date": "2026-08-07",
+        "snippet": "The company is subsidizing EV leases for gig drivers in ten metro areas, part of a broader push to electrify its driver fleet; the program includes access to a network of commercial fast-charging hubs."
+      }
+    ]
+  }
+]
